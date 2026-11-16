@@ -1,5 +1,7 @@
 # Relay
 
+**This is a very basic attempt on running deep research agents. Just for study. 
+**
 Run the first offline research workflow with Python 3.11 or later. It uses
 synthetic pricing snapshots and the standard library.
 
